@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+results/*
+!results/README.md
+*.npy
+*.u32le
+*.u16le
+*.ids.canon.txt
+*.ids.from_*.txt
